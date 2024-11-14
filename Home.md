@@ -2,7 +2,7 @@
 
 **Please see a demo video of how the full system works on: https://youtu.be/Z4aFD09G2do**
 
-## **Deliverables summary**
+# ## **Deliverables summary**
 
 Our deliverable for SCF29 submission consisted of five deliverables that can be summarized in improving our (MVP) by integrating with additional payment systems for Cash-in, resulting in two extra countries, cards, and a pilot wallet integrations with Beans App. This allows paying users to utilize more legacy systems to make payments for the desired services. 
 Additionally, we improved the merchant module, so service providers can verify that a service has been paid on the platform before proceeding to provide it to the end user, by using the merchant Dashboard.
