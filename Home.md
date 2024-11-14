@@ -1,6 +1,3 @@
-
-![WhatsApp Image 2024-11-14 at 8 29 36 AM](https://github.com/user-attachments/assets/887b422d-22ca-4fcd-b344-c2edeb43458c)
-![WhatsApp Image 2024-11-14 at 8 30 19 AM](https://github.com/user-attachments/assets/5b22f710-0f31-4233-8c9b-103735aa474b)
 # Unalivio's SCF#29 tracker
 
 **Please see a demo video of how the full system works on: https://youtu.be/Z4aFD09G2do**
@@ -77,3 +74,6 @@ Launch and test different incentives schemes to measure and increase Stellar usa
 * Add gifts on purchase
 From all these, the only one that had an impact on transactions was gifting an “extra” good at purchase. 
 See testing image here:
+
+![WhatsApp Image 2024-11-14 at 8 29 36 AM](https://github.com/user-attachments/assets/887b422d-22ca-4fcd-b344-c2edeb43458c)
+![WhatsApp Image 2024-11-14 at 8 30 19 AM](https://github.com/user-attachments/assets/5b22f710-0f31-4233-8c9b-103735aa474b)
