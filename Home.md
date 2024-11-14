@@ -1,16 +1,16 @@
-### **### ## # Unalivio's SCF#29 tracker**
+# ### **### ## # Unalivio's SCF#29 tracker**
 
 **Please see a demo video of how the full system works on: https://youtu.be/Z4aFD09G2do**
 
-## **## Deliverables List**
+## ## **## Deliverables List**
 Our deliverable for SCF29 submission consisted of five deliverables that can be summarized in improving our (MVP) by integrating with additional payment systems for Cash-in, resulting in two extra countries, cards, and a pilot wallet integrations with Beans App. This allows paying users to utilize more legacy systems to make payments for the desired services. 
 Additionally, we improved the merchant module, so service providers can verify that a service has been paid on the platform before proceeding to provide it to the end user, by using the merchant Dashboard.
 Finally we have been testing different incentive schemes to increase usage on Unalivio.
 
-**# **## Deliverable 1****
+**### **# **## Deliverable 1******
 Two additional cash-in countries. We leverage this with our network of Stellar anchors, such as Alfred Pay and more for Brazil/Peru and more LatAm countries
 
-# **New country additions**
+### # **New country additions**
 Starting in October, users can pay in Unalivio using bank wires from Chile, Mexico, Peru and Argentina. (Before we only served Chile and Mexico)
 
 Reviewer Instructions: Reviewer logs into [www.unalivio.com](http://www.unalivio.com/), creates an order and pays directly from their bank with a wire after completing KYC. 
@@ -19,11 +19,11 @@ Deliverable 2
 Description:  Increase USDC usage by connecting to Stellar anchor for cards Cash-in.
 
 
-**# ## **## Deliverable 2****
+**### **# ## **## Deliverable 2******
 Description:  Increase usage by integrating cards for Cash-in, prioritizing Stellar anchor for increased USDC usage.
 
 
-# ## Card Cash-in, and integration with Stellar Anchor 
+### # ## Card Cash-in, and integration with Stellar Anchor 
 After running surveys and tests, we concluded our users prefer cards for making international payments. We decided to integrate card options for payments.
 This included setting up a company in Mexico in order to do this process. Setting up a company consisted on completing legal paperwork with our operation company in Panama, working with legal teams in Mexico and completing different requirements to be 100% compliant with the law
 Result: Card cash in Completed 👍, Mexican setup 90% ready. We have integrated Stripe as a temporary solution, and are also completing the PMI card integration from Mexico, to migrate all TXs to USDC.
@@ -32,11 +32,11 @@ We will migrate all card transactions to PMI after a final review with our banki
 Reviewer Instructions: Reviewer creates an order and completes payment with a debit or credit card. After payment user receives immediate confirmation, and checks automation process.
 Result: Competed 👍. We built all backend systems and integrated into Stripe and Stellar anchor PMI to trigger order confirmations.
 
-**# **## Deliverable 3****
+**### **# **## Deliverable 3******
 Build a merchant order confirmation module.
 
 
-# **Build Merchant backoffice**
+### # **Build Merchant backoffice**
 Develop admin features requested by merchant users:
 
 Based on feedback from our merchants, we developed a “Sales and confirmation for Employees Hub and module. This module allows store owners to create subaccounts for employees, enabling them to conveniently and securely verify online transactions and confirm payment histories.
@@ -45,7 +45,7 @@ Result: Completed 👍 Backend completed and frontend system operational for mer
 Please see demo on this video
 
 
-**# Deliverable 4**
+**### **# Deliverable 4****
 Pilot integration with Stellar wallet partner; Integrate into Beans app wallet:
 
 Result: Competed 👍 Backend completed and frontend system integrated for payments with Beans app. 
@@ -53,7 +53,7 @@ How to validate: Please select and order from this list, and pay from beans app 
 See the list of orders to test from beans on this link: LINK
 
 
-**# Deliverable 5**
+**### **# Deliverable 5****
 Incentives program to grow Stellar transactions and volume
 
 
