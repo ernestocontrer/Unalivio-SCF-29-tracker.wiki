@@ -8,7 +8,7 @@ Our deliverable for SCF29 submission consisted of five deliverables that can be 
 Additionally, we improved the merchant module, so service providers can verify that a service has been paid on the platform before proceeding to provide it to the end user, by using the merchant Dashboard.
 Finally we have been testing different incentive schemes to increase usage on Unalivio.
 
-**Deliverable 1**
+# **Deliverable 1**
 
 Two additional cash-in countries. We leverage this with our network of Stellar anchors, such as Alfred Pay and more for Brazil/Peru and more LatAm countries
 
@@ -19,7 +19,7 @@ Reviewer Instructions: Reviewer logs into [www.unalivio.com](http://www.unalivio
 Result: Competed 👍. We built the backend and frontend system, KYC program, and all details of UX/UI for making payments.
 
 
-**Deliverable 2**
+# **Deliverable 2**
 
 Description:  Increase usage by integrating cards for Cash-in, prioritizing Stellar anchor for increased USDC usage.
 
@@ -33,7 +33,7 @@ We will migrate all card transactions to PMI after a final review with our banki
 Reviewer Instructions: Reviewer creates an order and completes payment with a debit or credit card. After payment user receives immediate confirmation, and checks automation process.
 Result: Competed 👍. We built all backend systems and integrated into Stripe and Stellar anchor PMI to trigger order confirmations.
 
-**Deliverable 3**
+# **Deliverable 3**
 
 Build a merchant order confirmation module.
 
@@ -47,7 +47,7 @@ Result: Completed 👍 Backend completed and frontend system operational for mer
 Please see demo on this video
 
 
-**Deliverable 4**
+# **Deliverable 4**
 
 Pilot integration with Stellar wallet partner; Integrate into Beans app wallet:
 
@@ -56,7 +56,7 @@ How to validate: Please select and order from this list, and pay from beans app 
 See the list of orders to test from beans on this link: LINK
 
 
-**Deliverable 5**
+# **Deliverable 5**
 
 Incentives program to grow Stellar transactions and volume
 
