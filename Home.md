@@ -56,6 +56,7 @@ Pilot integration with Stellar wallet partner; Integrate into Beans app wallet:
 
 **Result:** Competed 👍 Backend completed and frontend system integrated for payments with Beans app. 
 How to validate: Please select and order from this list, and pay from beans app (These are 1.5 USDC donations to a dog shelter! You will be testing, and doing good! 
+
 See the list of orders to test from beans on this link: LINK
 
 
