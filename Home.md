@@ -20,6 +20,7 @@ Result: Competed 👍. We built the backend and frontend system, KYC program, an
 
 
 **Deliverable 2**
+
 Description:  Increase usage by integrating cards for Cash-in, prioritizing Stellar anchor for increased USDC usage.
 
 
