@@ -9,6 +9,7 @@ Additionally, we improved the merchant module, so service providers can verify t
 Finally we have been testing different incentive schemes to increase usage on Unalivio.
 
 **Deliverable 1**
+
 Two additional cash-in countries. We leverage this with our network of Stellar anchors, such as Alfred Pay and more for Brazil/Peru and more LatAm countries
 
 **New country additions**
@@ -16,8 +17,6 @@ Starting in October, users can pay in Unalivio using bank wires from Chile, Mexi
 
 Reviewer Instructions: Reviewer logs into [www.unalivio.com](http://www.unalivio.com/), creates an order and pays directly from their bank with a wire after completing KYC. 
 Result: Competed 👍. We built the backend and frontend system, KYC program, and all details of UX/UI for making payments.
-Deliverable 2
-Description:  Increase USDC usage by connecting to Stellar anchor for cards Cash-in.
 
 
 **Deliverable 2**
@@ -34,6 +33,7 @@ Reviewer Instructions: Reviewer creates an order and completes payment with a de
 Result: Competed 👍. We built all backend systems and integrated into Stripe and Stellar anchor PMI to trigger order confirmations.
 
 **Deliverable 3**
+
 Build a merchant order confirmation module.
 
 
@@ -47,6 +47,7 @@ Please see demo on this video
 
 
 **Deliverable 4**
+
 Pilot integration with Stellar wallet partner; Integrate into Beans app wallet:
 
 Result: Competed 👍 Backend completed and frontend system integrated for payments with Beans app. 
@@ -55,6 +56,7 @@ See the list of orders to test from beans on this link: LINK
 
 
 **Deliverable 5**
+
 Incentives program to grow Stellar transactions and volume
 
 
